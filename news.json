@@ -24,6 +24,16 @@
       }
     },
     {
+      "date": "2026-11-27",
+      "tag": { "ru": "Привет!", "en": "Hello!" },
+      "title": { "ru": "Тест", "en": "Test" },
+      "text": {
+        "ru": "Обновил лаунчер. тест новость!",
+        "en": "Updated the launcher. test news!"
+      },
+      "image": "https://i.pinimg.com/originals/ab/98/71/ab987122fd4f0e67467202781d96e318.jpg"
+    },
+    {
       "date": "2026-11-24",
       "tag": {
         "ru": "Лаунчер",
